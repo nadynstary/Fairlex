@@ -1,21 +1,40 @@
-@import url('https://fonts.googleapis.com/css2?family=Italiana&family=DM+Sans:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+24&family=Inter:wght@400;600&display=swap');
 
-html, body, [class*="css"] { font-family: 'DM Sans', sans-serif; }
-.stApp { background: radial-gradient(circle at 70% 20%, #3a3a3d 0%, #161616 60%); }
+html { font-size: 112.5%; }
+html, body, .stApp, .stMarkdown, label, button, input, textarea,
+[data-baseweb="select"] * { font-family: 'Inter', sans-serif; }
 
 /* hide Streamlit's default chrome */
 #MainMenu, footer, [data-testid="stHeader"] { visibility: hidden; }
 
-.topbar { display:flex; justify-content:space-between; color:#FF3D6E; font-size:1.05rem; }
-.topbar span, .topbar a { margin-right:2rem; color:#FF3D6E; text-decoration:none; }
-.hero { font-family:'Italiana', serif; font-size:6rem; text-align:center; margin:3rem 0 1.5rem; }
+.block-container { max-width: 1000px; }
+
+.topbar { display:flex; justify-content:space-between; font-size:1.05rem; }
+.topbar span { margin-right:2rem; color:#FF3D6E; }
+
+/* title */
+h1.hero {
+    font-family: 'Jacquard 24', serif !important;
+    font-size: clamp(5rem, 12vw, 11rem) !important;
+    line-height: 1;
+    text-align: center;
+    margin: 4rem 0 2rem;
+}
 
 /* the pill input */
-.stTextArea textarea { border-radius: 28px; padding: 1.1rem 1.5rem; background: rgba(255,255,255,0.08); }
+.stTextArea textarea {
+    border-radius: 28px; padding: 1.1rem 1.5rem;
+    background: rgba(74, 74, 74, 0.603); font-size: 1.15rem;
+}
 /* upload box */
 [data-testid="stFileUploader"] section { border-radius: 18px; background: rgba(255,255,255,0.06); }
 /* buttons */
-.stButton > button { border-radius: 999px; font-weight: 600; padding: .6rem 2rem; }
+.stButton > button { border-radius: 999px; font-weight: 600; font-size: 1.1rem; padding: .8rem 2.4rem; }
 /* summary card */
-[data-testid="stVerticalBlockBorderWrapper"] { background:#000; border-radius: 32px; padding: 1rem 1.5rem; }
-.block-container { max-width: 900px; }
+[data-testid="stVerticalBlockBorderWrapper"] { background:#2e2e2e; border-radius: 32px; padding: 1rem 1.5rem; }
+.stApp, .stMarkdown p, .stMarkdown li, label, label p,
+.stTextArea textarea, [data-baseweb="select"] div,
+[data-testid="stFileUploader"] *, .stButton button, .stCaption {
+    font-size: 1.1rem !important;
+}
+h2, h3 { font-size: 1.6rem !important; }

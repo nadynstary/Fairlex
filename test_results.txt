@@ -1,0 +1,15 @@
+PASS | Imports | all modules imported
+PASS | Category prompts | ['Educational', 'Governmental', 'Financial', 'Healthcare', 'Creating a new accou
+PASS | read_file (.txt path) | 1780 chars
+PASS | read_file (.pdf path) | 51123 chars
+PASS | extract_text_url (valid) | 28813 chars
+PASS | extract_text_url (blocks localhost) | blocked as expected
+PASS | retrieve_data (no filter) | best 0.428 -> SA_PDPL(SA), Article 26
+PASS | retrieve_data (jurisdiction filter) | EU, BH, SA filters OK
+PASS | label() incl. annex chunks | ['EU Unfair Terms Directive(EU), Annex(b)', 'EU Unfair Terms Directive(EU), Anne
+PASS | summarizer | 2652 chars
+PASS | explain_clause | answer 2277 chars, 4 sources
+PASS | explain_clause (out-of-scope clause) | Hello! I am Fairlex, and I am here to help you understand your legal documents i
+PASS | pick_clauses | 3 clauses
+FAIL | analyze_document | ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high deman
+13/14 tests passed

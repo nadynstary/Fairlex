@@ -18,6 +18,9 @@ def read_file(source) -> str:
     if name.endswith("docx"):
         return"\n".join(p.text for p in Document(source).paragraphs)
     if name.endswith(".txt"):
-        return source.read().decode("utf-8", errors= "ignore")
+        if is_path:
+            with open(source, encoding="utf-8", errors="ignore") as f:
+                return f.read()
+        return source.read().decode("utf-8", errors="ignore")
     #if file type source none of the above
     raise ValueError("Unsupported file type")
