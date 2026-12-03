@@ -4,4 +4,7 @@ __pycache__/
 chroma_db/
 embeddings.npy
 desktop.ini
+test_results.txt
+
+
 
