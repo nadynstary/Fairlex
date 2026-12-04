@@ -10,7 +10,7 @@ def test(name, fn):
     print(f"running: {name} ...", flush=True)
     try:
         detail = fn()
-        results.append((name, "PASS", str(detail)[:80]))
+        results.append((name, "PASS", str(detail)[:1500]))
         print("  PASS", flush=True)
     except Exception as e:
         results.append((name, "FAIL", f"{type(e).__name__}: {str(e)[:100]}"))
